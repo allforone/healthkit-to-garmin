@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "healthkit-to-garmin"
 version = "0.1.0"
-description = "High-fidelity Apple Health to Garmin Connect workout migration"
+description = "Apple Health to Garmin Connect: migrate Apple Watch workouts from HealthKit to FIT at full resolution"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { file = "LICENSE" }
