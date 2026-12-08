@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Local state and personal data
+apple_health_export/
+fit_files/
+garmin_inventory.json
+migration_plan.json
+uploaded.json
+upload_log.jsonl
+*.tokens.json
+.env
+.env.*
+!examples/.env.example
+
+# Xcode
+DerivedData/
+build-signed/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+*.xcodeproj/*.xcuserdatad/
+
+# macOS
+.DS_Store

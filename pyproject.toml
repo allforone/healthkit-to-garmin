@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "healthkit-to-garmin"
+version = "0.1.0"
+description = "High-fidelity Apple Health to Garmin Connect workout migration"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+  { name = "healthkit-to-garmin contributors" },
+]
+keywords = ["healthkit", "garmin", "fit", "workout", "migration"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+  "fit-tool>=0.9.15",
+  "garminconnect>=0.2.40",
+]
+
+[project.scripts]
+hk2g = "healthkit_garmin.cli:main"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/allforone/healthkit-to-garmin"
+Issues = "https://github.com/allforone/healthkit-to-garmin/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/healthkit_garmin"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
